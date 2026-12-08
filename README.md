@@ -34,11 +34,17 @@ Repository Contents
 Risk Rating Summary
 #	Finding	Risk Level
 1	SQL Injection → authentication bypass	🔴 Critical
+
 2	Public database backup exposed (/old/)	🔴 Critical
+
 3	Weak, dictionary-crackable PDF passwords	🟠 High
+
 4	Username enumeration	🟡 Medium
+
 5	Sensitive paths disclosed via robots.txt	🟢 Low
+
 6	PDF metadata leakage	🟢 Low
+
 Author
 
 Jonathan Favour Chisom Cybersecurity Analyst / Threat Intelligence Analyst BSc Cybersecurity · Networkwalks Cybersecurity Program LinkedIn
